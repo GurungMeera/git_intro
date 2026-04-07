@@ -1,2 +1,1 @@
 Meera Gurung
-7
